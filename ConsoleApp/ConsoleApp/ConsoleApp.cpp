@@ -6,5 +6,4 @@ int main() {
 	string x;
 	cin >> x;
 	cout << x;
-	// hello world
 }
