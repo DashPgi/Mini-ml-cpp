@@ -1,6 +1,7 @@
 #include <iostream>
 #include <string>
 #include <fstream>
+#include <sstream>
 using namespace std;
 
 int main() {
@@ -13,6 +14,7 @@ int main() {
 	while (getline(file, line)) {
 		cout << line << endl;
 		row++;
+		stringstream ss(line);
 	}
 	cout << row;
 	file.close();
