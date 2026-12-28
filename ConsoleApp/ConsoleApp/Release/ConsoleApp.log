@@ -1,7 +1,7 @@
 ﻿  ConsoleApp.cpp
   Generating code
-  1 of 152 functions ( 0.7%) were compiled, the rest were copied from previous compilation.
-    0 functions were new in current compilation
-    0 functions had inline decision re-evaluated but remain unchanged
+  9 of 177 functions ( 5.1%) were compiled, the rest were copied from previous compilation.
+    7 functions were new in current compilation
+    17 functions had inline decision re-evaluated but remain unchanged
   Finished generating code
   ConsoleApp.vcxproj -> C:\Users\Ariyana-Soft\Desktop\P G I\code\Mini-ml-cpp\ConsoleApp\Release\ConsoleApp.exe

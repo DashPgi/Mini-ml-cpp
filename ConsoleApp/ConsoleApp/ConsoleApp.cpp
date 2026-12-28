@@ -9,13 +9,24 @@ int main() {
 	ifstream file("C:\\Users\\Ariyana-Soft\\Desktop\\P G I\\code\\Mini-ml-cpp\\Raw\\attention.csv");
 	string line;
 	int row = 0;
-	int cloumn = 0;
+	int column = 0;
 
-	while (getline(file, line)) {
-		cout << line << endl;
-		row++;
-		stringstream ss(line);
-	}
-	cout << row;
+    while (getline(file, line))
+    {
+        row++;
+        cout << line << endl;
+        if (row == 1)
+        {
+            stringstream ss(line);
+            string value;
+
+            while (getline(ss, value, ','))
+            {
+                column++;
+            }
+        }
+    }
+	cout << row << endl;
+	cout << column;
 	file.close();
 }
