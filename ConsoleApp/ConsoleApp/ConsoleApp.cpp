@@ -2,6 +2,8 @@
 #include <string>
 #include <fstream>
 #include <sstream>
+#include <Eigen/Dense>
+
 using namespace std;
 
 int main() {
@@ -10,7 +12,7 @@ int main() {
 	string line;
 	int row = 0;
 	int column = 0;
-
+    /*
     while (getline(file, line))
     {
         row++;
@@ -26,7 +28,8 @@ int main() {
             }
         }
     }
-	cout << row << endl;
-	cout << column;
+    */
+	cout << "row : " << row << endl;
+	cout << "column : " << column;
 	file.close();
 }
