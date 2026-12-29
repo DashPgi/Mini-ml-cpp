@@ -12,24 +12,25 @@ int main() {
 	string line;
 	int row = 0;
 	int column = 0;
-    /*
+
     while (getline(file, line))
     {
         row++;
-        cout << line << endl;
-        if (row == 1)
-        {
-            stringstream ss(line);
-            string value;
+       // cout << line << endl;
 
-            while (getline(ss, value, ','))
-            {
-                column++;
-            }
-        }
+       stringstream ss(line);
+       string value;
+       while (getline(ss, value, ','))
+       {
+           cout << value << endl;
+           column++;
+       }
+
     }
-    */
+
 	cout << "row : " << row << endl;
 	cout << "column : " << column;
+
+
 	file.close();
 }
