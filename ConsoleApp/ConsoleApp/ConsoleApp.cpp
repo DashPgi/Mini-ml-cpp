@@ -16,16 +16,15 @@ int main() {
     while (getline(file, line))
     {
         row++;
-       // cout << line << endl;
-
-       stringstream ss(line);
-       string value;
-       while (getline(ss, value, ','))
-       {
-           cout << value << endl;
-           column++;
-       }
-
+       cout << line << endl;
+	   if (row == 1) {
+		   stringstream ss(line);
+		   string value;
+		   while (getline(ss, value, ','))
+		   {
+			   column++;
+		   }
+		}
     }
 
 	cout << "row : " << row << endl;
